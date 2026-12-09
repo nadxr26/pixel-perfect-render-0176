@@ -113,6 +113,13 @@
       "when": 1795024545786,
       "tag": "0015_knockout_requires_power_of_two",
       "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1796814232878,
+      "tag": "0016_remove_new_payment_platform_fee",
+      "breakpoints": true
     }
   ]
 }

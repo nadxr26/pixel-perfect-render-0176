@@ -20,6 +20,7 @@ export type Database = {
           hidden_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           conversation_id: string
           hidden_at?: string | null
@@ -48,6 +49,7 @@ export type Database = {
           is_group: boolean
           name: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -70,6 +72,7 @@ export type Database = {
           follower_id: string
           following_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           follower_id?: string
@@ -112,6 +115,7 @@ export type Database = {
           status: string
           total_price: number
         }
+        ComputedFields: never
         Insert: {
           amount_per_player?: number
           booking_date: string
@@ -167,6 +171,7 @@ export type Database = {
           spots: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           joined_at?: string
@@ -201,6 +206,7 @@ export type Database = {
           match_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           match_id: string
@@ -242,6 +248,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_per_player?: number | null
           booking_id?: string | null
@@ -302,6 +309,7 @@ export type Database = {
           reply_to: string | null
           sender_id: string
         }
+        ComputedFields: never
         Insert: {
           conversation_id: string
           created_at?: string
@@ -348,6 +356,7 @@ export type Database = {
           skill: number
           sportsmanship: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           match_id: string
@@ -390,6 +399,7 @@ export type Database = {
           skill_level: string
           sports: string[]
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           created_at?: string
@@ -420,6 +430,7 @@ export type Database = {
           team_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           joined_at?: string
           team_id: string
@@ -456,6 +467,7 @@ export type Database = {
           name: string
           sport: string
         }
+        ComputedFields: never
         Insert: {
           captain_id?: string
           city?: string
@@ -494,6 +506,7 @@ export type Database = {
           team_b: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -546,6 +559,7 @@ export type Database = {
           team_id: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           registered_at?: string
           team_id: string
@@ -589,6 +603,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string
@@ -643,6 +658,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           lat: number
           lng: number
@@ -673,6 +689,7 @@ export type Database = {
           price_per_hour: number | null
           sports: string[]
         }
+        ComputedFields: never
         Insert: {
           access?: string
           active?: boolean
@@ -764,7 +781,7 @@ export type Database = {
       leave_team: { Args: { _t: string }; Returns: undefined }
       leave_waitlist: { Args: { _m: string }; Returns: undefined }
       list_players: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           city: string
           distance_hidden: boolean
@@ -778,7 +795,7 @@ export type Database = {
         }[]
       }
       list_teams: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           captain_id: string
           captain_name: string
@@ -793,7 +810,7 @@ export type Database = {
       }
       mark_read: { Args: { _conv: string }; Returns: undefined }
       my_match_history: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           ground_id: string
           is_host: boolean
