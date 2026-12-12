@@ -1,3 +1,3 @@
 - [x] AI assistant (Coach): floating chat, voice in, read-aloud
-- [ ] Remove the ₹10 platform fee from new booking and match payment totals without changing saved records
-- [ ] Add verified real checkout after recipient and payment-provider setup are confirmed
+- [x] Remove the ₹10 platform fee from new booking and match payment totals without changing saved records
+- [ ] Add direct host payments through a verified PhonePe destination; confirm whether hosts provide UPI ID/QR or only a phone number before building the payment screen
